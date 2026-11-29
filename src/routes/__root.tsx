@@ -120,6 +120,11 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js" />
+        <script
+          src="https://files.bpcontent.cloud/2026-11-29/17/20261129173621-SFPQQAA6.js"
+          defer
+        />
       </body>
     </html>
   );
